@@ -1,0 +1,9 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# OS files
+.DS_Store
+Thumbs.db
